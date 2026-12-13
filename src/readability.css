@@ -1,0 +1,82 @@
+/* A small type-size lift for easier reading without changing the page structure. */
+.content p,
+.content small,
+.content label,
+.content .section-kicker,
+.content .breadcrumbs,
+.content .local-indicator,
+.content .nav-link,
+.content .workspace-switch,
+.content .profile,
+.content .privacy-card,
+.content .button,
+.content .link-button,
+.content .text-button,
+.content .back-link,
+.content .badge,
+.content .category-label,
+.content .human-note,
+.content .source-footer,
+.content .doc-disclaimer,
+.content .document-field label,
+.content .tab-row button,
+.content .result-nav button,
+.content .result-stat,
+.content .item-actions select,
+.content .question-row select,
+.content input,
+.content textarea,
+.content select {
+  font-size: max(11px, 1.08em);
+}
+
+.content h1 { font-size: 29px; }
+.content h2 { font-size: 16px; }
+.content h3 { font-size: 14px; }
+.content .stat-card > small,
+.content .brief-card-foot > span:first-child,
+.content .setting-row small,
+.content .analysis-note p,
+.content .why-text,
+.content .suggested-question,
+.content .aside-card p,
+.content .empty-small span { font-size: 10px; }
+.content .stat-top,
+.content .section-heading p,
+.content .page-heading p,
+.content .analysis-intro p,
+.content .result-title p,
+.content .document-top p { font-size: 12px; }
+.content .stat-card > b { font-size: 27px; }
+.content .brief-card h3,
+.content .requirement-card h3,
+.content .document-top h2 { font-size: 15px; }
+.content .document-field p,
+.content .source-text { font-size: 12px; }
+.content .result-stat b { font-size: 19px; }
+.content .composer textarea { font-size: 13px; }
+.landing-nav nav,
+.hero > p,
+.text-link,
+.trust-row,
+.steps p,
+.feature-band > div:first-child > p,
+.feature-item p,
+.landing footer { font-size: 11px; }
+.hero h1 { font-size: clamp(42px, 5.2vw, 64px); }
+.steps h3,
+.feature-item h3 { font-size: 13px; }
+.preview-main .req b,
+.preview-main .req span { font-size: 9px; }
+.preview-main .req small,
+.preview-main .card-title,
+.preview-nav { font-size: 9px; }
+
+@media (max-width: 720px) {
+  .content h1 { font-size: 25px; }
+  .content .page-heading p,
+  .content .analysis-intro p,
+  .content .result-title p { font-size: 11px; }
+  .landing-nav nav { font-size: 10px; }
+  .hero h1 { font-size: 44px; }
+}

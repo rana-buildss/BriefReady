@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Vite and TypeScript caches
+.vite/
+*.tsbuildinfo
+
+# Deployment metadata
+.vercel/
+
+# Logs and OS/editor files
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
